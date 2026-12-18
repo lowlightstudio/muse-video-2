@@ -1,0 +1,115 @@
+{
+ "note": "Prompt templates for Muse Video 2 (APIMart muse-video-2-ext). Each is a filled example: swap the subject, keep the structure. Status says whether we tested it.",
+ "templates": [
+  {
+   "id": "talk-to-camera",
+   "title": "One person talks to camera, single shot",
+   "mode": "frame",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 1,
+   "status": "tested by LOWLIGHT STUDIO on 17 Dec 2026 (8 s clips, one photo as first frame)",
+   "fill": "Minimal form: a person, a place, one move, one line. Replace the example line with your own (under 3 words per second) and swap the person and place for what your first-frame photo shows. When you need more control, add the lighting, camera and acting blocks from restrained-acting.",
+   "prompt": "The host sits at a 1990s American TV studio desk with colourful foam microphones, the studio exactly as in the first frame. One continuous shot, no cuts. Slow push-in from the desk to the host's face. The host leans slightly towards the camera and says in a warm, low, relaxed American voice, \"Okay, I made this in eight seconds, and I want you to see how.\" The host says it exactly once and the mouth stops moving when the line ends. Sound: soft studio room tone, a faint microphone hum. No music, no on-screen text."
+  },
+  {
+   "id": "two-shot-cut",
+   "title": "Two shots with one hard cut",
+   "mode": "frame",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 1,
+   "status": "tested by LOWLIGHT STUDIO on 17 Dec 2026 (8 s clips, one photo as first frame)",
+   "fill": "Shot 1 comes from your photo; shot 2 is invented by the model, so name the same outfit and glasses again. One line per shot.",
+   "prompt": "8 seconds, 9:16, two shots with one hard cut at 4s.\nShot 1 [0-4s]: The host sits at the 1990s TV studio desk exactly as in the first frame. Medium close-up, slow push-in. The host says in a warm, low, relaxed American voice, \"Okay, so nobody told you about this.\"\nShot 2 [4-8s]: Hard cut to a wide shot from the side of the studio, a camera operator's view across the colourful microphones. The host, in the same navy blazer and round glasses, turns to the camera and laughs, \"Welcome to the show.\"\nEach line is spoken exactly once. Sound: studio room tone, a short laugh track on the cut. No music, no on-screen text."
+  },
+  {
+   "id": "restrained-acting",
+   "title": "Held-back emotion, the 8-block version",
+   "mode": "frame",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 1,
+   "status": "tested by LOWLIGHT STUDIO on 17 Dec 2026 (8 s clips, one photo as first frame)",
+   "fill": "The pattern is: what causes the feeling, how the person hides it, where it shows in the body, tied to a second or a line. Never write the bare emotion word.",
+   "prompt": "SCENE: a 1990s American TV studio, the set exactly as in the first frame. The host, in a navy blazer and round tortoiseshell glasses, has just been told off-camera that the show is cancelled. Warm tungsten practical lights from the two wall sconces and the lit ON AIR sign, soft shadows, a muted blue and wood-brown palette.\nCAMERA: a studio camera at the host's eye level, 2 metres away, one very slow push-in from medium shot to close-up by 8 seconds, slight natural drift, no cuts.\nACTING: the host is stung, but keeps smiling for the audience. For the first 3 seconds the smile stays fixed while the breath catches once and a thumb presses hard into the back of the other hand under the desk edge. At 3s the host swallows, the jaw tightens and the eyes shine and one tear stays unshed. At 5s the host says quietly, almost to themself, with one small shaky breath before the words: \"Well. That was a good run.\" Then the smile returns, a little too bright. The lips stay still outside the line.\nSOUND: faint studio hum, a distant cough, one soft inhale. No music, no on-screen text.\nLOCKS: same face, glasses, blazer for the whole shot; the host never looks away from the lens."
+  },
+  {
+   "id": "camera-move",
+   "title": "One camera move around a prop, no speech",
+   "mode": "frame",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 1,
+   "status": "tested by LOWLIGHT STUDIO on 17 Dec 2026 (8 s clips, one photo as first frame)",
+   "fill": "Move the camera 90 degrees at most. Past that, the model invents the parts of the set it has not seen (name what should be behind, or add a photo of the empty set in reference mode).",
+   "prompt": "The host at the 1990s TV studio desk exactly as in the first frame. One continuous shot, no cuts. The camera orbits slowly a quarter circle around the desk from the front to the host's right side, passing between the microphones, while the host lifts a coloured foam microphone and taps it twice with a fingertip, then looks into the lens and smiles. Sound: two soft taps, room tone. No speech, no music, no on-screen text."
+  },
+  {
+   "id": "long-take",
+   "title": "One long unbroken shot, 15 to 30 seconds",
+   "mode": "text",
+   "seconds": 20,
+   "ratio": "9:16",
+   "images": 0,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "Describe events inside ONE shot with time ranges. Past about 13 s, check the second half and trim in an audio pause if it drifts.",
+   "prompt": "A single unbroken 20-second vertical 9:16 shot. The same physical camera records every frame, handheld at chest height. One continuous shot, no cuts, no edits or dissolves. The timing below describes events inside this one continuous shot, never separate shots.\n0-5 seconds: a baker in a flour-dusted apron carries a tray of rolls out of a brick oven and sets it on a steel table, steam rising into the window light.\n5-10 seconds: the baker brushes each roll with melted butter, one by one, the brush ticking against the tray.\n10-15 seconds: the baker lifts one roll, breaks it open and holds it towards the lens, steam curling out of the crumb.\n15-20 seconds: the baker takes a bite, closes the eyes for a moment, and nods slowly.\nSound: oven fan hum, the tray scraping steel, the brush ticking, a soft bite. No music, no speech, no on-screen text."
+  },
+  {
+   "id": "archive-look",
+   "title": "Archive or period look (16 mm documentary)",
+   "mode": "text",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 0,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "The first sentence sets the format and the era. Then one physical beat per time range, with the camera in square brackets. A word like 'trailer' brings music, so avoid it.",
+   "prompt": "Gritty 16mm cinema verite, authentic 1970s Paris street documentary footage, the grain of old negative, heavy shoulder-mounted handheld shake, subtle light leaks.\n0-3s: [Close, handheld, tracking] a street vendor in a wool coat arranges oranges in a wooden crate, breath visible in the cold air.\n3-6s: [Medium, handheld] the vendor calls out to a passer-by, \"Two for a franc, madame!\", and she laughs and shakes her head.\n6-8s: [Close, handheld] a coin lands in the vendor's glove and a hand slides an orange into a paper bag.\nSound: street ambience, distant traffic, paper rustling. No music, no on-screen text."
+  },
+  {
+   "id": "stylised-animation",
+   "title": "Stylised animation (claymation, 2D, ink)",
+   "mode": "reference",
+   "seconds": 12,
+   "ratio": "16:9",
+   "images": 1,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "Image 1 is a storyboard or style frame. State the physical look (materials, not quality words), number the shots, and say the board itself never appears.",
+   "prompt": "Shoot the storyboard in @Image1 as a claymation film: 12 seconds, four shots. The look: hand-sculpted plasticine characters with visible thumbprints, soft studio light from the upper left, shallow depth of field, a slightly jerky 12-frames-per-second movement.\n1. [0-3s] Wide: a small clay fox peeks out from a hollow log.\n2. [3-6s] Close: the fox sniffs a clay mushroom and sneezes, its ears flapping.\n3. [6-9s] Medium: the fox tiptoes across a felt-grass meadow towards a cardboard moon.\n4. [9-12s] Wide: the fox sits down under the moon and the camera pulls back slowly.\nSound: soft footsteps, a tiny sneeze, crickets. No music, no speech, no on-screen text. The storyboard itself never appears; from the first frame it is the finished film."
+  },
+  {
+   "id": "product-ad",
+   "title": "Short product ad with one spoken line",
+   "mode": "reference",
+   "seconds": 10,
+   "ratio": "9:16",
+   "images": 2,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "Image 1 is the product sheet, image 2 the person. Describe the person ONCE and paste the same words in every prompt of the series. One line only: about 30 words fit in 10 s.",
+   "prompt": "The presenter from @Image2 gives only their face, hair and build; the clothes are a green linen shirt. The bottle from @Image1 gives only the product: a matte white bottle with a pale green cap and a small black label.\nA bright kitchen at breakfast time, soft daylight from a window on the left. The presenter stands at a wooden counter, picks up the bottle with the right hand, turns it so the label faces the lens, and says in a friendly, upbeat voice, \"This is the one thing I put in every morning, and my skin has not looked back.\" The presenter says it exactly once, with nothing added.\nMedium shot, slow push-in, the bottle in sharp focus. Sound: kitchen room tone, the cap clicking. No music, no on-screen text."
+  },
+  {
+   "id": "sign-text",
+   "title": "Exact lettering on a sign",
+   "mode": "frame",
+   "seconds": 6,
+   "ratio": "16:9",
+   "images": 1,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "Write every word exactly, say which surface it is on, and say the lettering is complete before the shot starts. Spelling is still not guaranteed in every frame: add the important text in your editor too.",
+   "prompt": "A chalkboard menu outside a small cafe, exactly as in the first frame. The sign reads exactly \"TODAY'S SPECIAL: TOMATO SOUP $8\". All lettering is already written before the shot begins and stays unchanged as the camera tilts down and back up slowly. Soft morning light, a bicycle leaning against the wall. Sound: street ambience, a bicycle bell far away. No speech, no music."
+  },
+  {
+   "id": "place-and-person",
+   "title": "A person in a place, from two reference images",
+   "mode": "reference",
+   "seconds": 8,
+   "ratio": "9:16",
+   "images": 2,
+   "status": "from Meta's guide and creator examples, not yet tested by us",
+   "fill": "One job per image: @Image1 gives only the person, @Image2 gives only the room. Reference mode does not keep a face from one photo reliably (see references/fixes.md): use frame mode if the face must match.",
+   "prompt": "The courier from @Image1 gives only their face, hair and body; the clothes are a yellow rain jacket and a black cap, described here and not taken from the image. @Image2 gives only the room: a narrow apartment hallway with a green door at the end.\nThe courier walks down the hallway towards the camera, checks the parcel in one hand, knocks twice on the green door and steps back. Handheld camera at chest height, one continuous shot, no cuts. Warm light from a single ceiling lamp. Sound: footsteps on wood, two knocks, a muffled radio behind the door. No music, no speech, no on-screen text."
+  }
+ ]
+}

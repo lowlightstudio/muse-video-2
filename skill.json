@@ -1,0 +1,8 @@
+{
+ "slug": "muse-video-2-prompts",
+ "name": "Muse Video 2 prompts",
+ "version": "1.0.0",
+ "trigger": "write a Muse Video 2 prompt",
+ "studio": "LOWLIGHT STUDIO",
+ "python_optional": []
+}
